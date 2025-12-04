@@ -1,0 +1,254 @@
+  * { margin:0;
+     padding:0;
+      box-sizing:border-box; 
+    }
+
+    body { font-family: 'Roboto', sans-serif; 
+        background:#f8f9fa;
+        color:#121311; 
+    }
+
+    a { text-decoration:none;
+         color:inherit;
+         }
+
+    /* HEADER / NAV */
+    header { background:#9b2a2a; 
+        color:#42a52e;
+        position:sticky; 
+        top:0;
+         z-index:1000; 
+        }
+    nav {
+         display:flex; 
+         justify-content:space-between; 
+         align-items:center;
+          padding:1rem 2rem;
+           flex-wrap:wrap;
+         }
+    .logo {
+         font-size:1.8rem;
+          font-weight:bold; 
+        }
+    .menu {
+         display:flex; 
+         gap:1rem; 
+        }
+    .menu a {
+         color:#a9b144;
+          padding:0.5rem 0.8rem; 
+          transition:0.3s; 
+        }
+    .menu a:hover {
+        background:#ffcc00;
+         color:#000;
+         border-radius:5px; 
+        }
+    .btn-signup { 
+        background:#ffcc00;
+         color:#000;
+          padding:0.5rem 1rem;
+          border-radius:5px; 
+          font-weight:bold; 
+          margin-left:1rem;
+        }
+
+    /* MENU HAMBURGUESA */
+    .hamburger {
+         display:none; 
+         flex-direction:column; 
+         cursor:pointer;
+         }
+    .hamburger span { 
+        height:3px;
+         width:25px; 
+         background:#27be13; 
+         margin:4px 0; 
+         border-radius:2px;
+         }
+
+    @media (
+        max-width:768px) {
+      .menu {
+         display:none;
+          flex-direction:column;
+           width:100%; 
+        }
+      .menu.active
+       { display:flex;
+         background:#000; 
+         padding:1rem 0; 
+        }
+      .hamburger { display:flex; }
+    }
+
+    /* HERO */
+    .hero {
+      background: url('https://blog.bewe.io/hubfs/Imported%20sitepage%20images/2019-02-plan-negocio-gimnasio-full.jpg') center/cover no-repeat;
+      height: 70vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      color:#fff;
+      text-align:center;
+      padding:0 1rem;
+    }
+    .hero h1 { 
+        font-size:3rem;
+         margin-bottom:1rem; 
+         text-shadow:2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+    .hero .btn { 
+        background:#ffcc00; 
+        color:#000;
+         padding:1rem 2rem;
+         border-radius:5px;
+          font-weight:bold;
+         }
+
+    /* SECCIÓN PLANES */
+    .plans { padding:4rem 2rem;
+         background:#a4a72b; 
+        }
+    .plans h2 { 
+        text-align:center;
+        margin-bottom:2rem;
+         font-size:2rem;
+          color:#000;
+         }
+    .plans-grid { 
+        display:grid;
+         grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); 
+         gap:2rem; 
+        }
+    .plan-card {
+         background:rgb(202, 196, 163); 
+        padding:2rem 1rem;
+         border-radius:10px;
+         text-align:center;
+         box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+    .plan-card h3 {
+         margin-bottom:1rem; 
+        font-size:1.5rem; 
+        color:#16bb2c; }
+    .plan-card .price 
+    { font-size:1.4rem; 
+        font-weight:bold;
+         margin-bottom:1rem;
+          color:#490eb6;
+         }
+    .plan-card ul {
+         list-style:none;
+        margin-bottom:1rem; 
+    }
+    .plan-card ul li { 
+        margin-bottom:0.5rem;
+     }
+    .plan-card .btn-join {
+         background:#800d0d;
+          color:#a31197;
+          padding:0.7rem 1.5rem;
+           border-radius:5px; 
+           font-weight:bold;
+            transition:0.3s;
+        }
+    .plan-card .btn-join:hover { 
+        background:#2c0ddd;
+     }
+
+    /* SECCIÓN BENEFICIOS */
+    .benefits {
+         padding:4rem 2rem;
+          background:#928484;
+         }
+    .benefits h2 {
+         text-align:center; 
+         margin-bottom:2rem;
+          font-size:2rem;
+         }
+    .benefits-list { 
+        max-width:900px; 
+        margin:0 auto; display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:2rem;
+        }
+    .benefits-list li {
+         background:#5c885c;
+        padding:1.5rem; 
+        border-radius:10px;
+        box-shadow:0 3px 8px rgba(235, 228, 228, 0.1); 
+        font-size:1.1rem;
+         }
+
+    /* SECCIÓN SEDES */
+    .locations {
+         padding:4rem 2rem;
+          background:#818da5;
+         }
+    .locations h2 {
+         text-align:center;
+          margin-bottom:2rem;
+           font-size:2rem;
+         }
+    .locations-grid { 
+        display:grid; 
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); 
+        gap:2rem; 
+    }
+    .location-card { 
+        background:#f1f1f1;
+         border-radius:10px;
+          padding:1.5rem; 
+          text-align:center;
+           box-shadow:0 3px 8px rgba(0,0,0,0.1);
+        }
+    .location-card h3 { 
+        margin-bottom:0.5rem;
+     }
+    .location-card p {
+         margin-bottom:0.3rem; 
+        }
+
+    /* NEWSLETTER */
+    .newsletter {
+         background:#8d6a6a;
+          padding:3rem 2rem;
+           text-align:center;
+         }
+    .newsletter input[type="email"] {
+         padding:0.6rem; 
+         width:250px; max-width:80%;
+          border:1px solid #7e4d4d;
+           border-radius:4px 0 0 4px; 
+        }
+    .newsletter button {
+         padding:0.6rem 1.2rem;
+          border:none; 
+          background:#158560;
+         color:#9e6423;
+         border-radius:0 4px 4px 0;
+         cursor:pointer;
+             }
+
+    /* FOOTER */
+    footer {
+         background:#000; 
+         color:#fff;
+        text-align:center;
+         padding:2rem 1rem; 
+         }
+    footer a { 
+        color:#ffcc00;
+         margin:0 0.5rem; 
+        }
+
+    img{
+        height: 150px;
+        margin: 10px;
+        border: 10px #333;
+        align-items: center;
+       
+    }

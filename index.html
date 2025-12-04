@@ -1,0 +1,142 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+ </head>
+ <body>
+     <header>
+    <nav>
+      <div class="logo">Smart Fit</div>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu">
+        <a href="#">Inicio</a>
+        <a href="#">Planes</a>
+        <a href="#">Sedes</a>
+        <a href="#">Clases</a>
+        <a href="#">Contacto</a>
+        <a href="#" class="btn-signup">Inscribirse</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Tu mejor versión empieza aquí</h1>
+    <a href="#planes" class="btn">Conoce nuestros planes</a>
+  </section>
+
+  <!-- PLANES -->
+  <section class="plans" id="planes">
+    <h2>Planes de Membresía</h2>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <img src="https://deportebarato.com/wp-content/uploads/2020/12/origin-workspace-24.jpg" alt="imgen">
+        <h3>Plan Fit</h3>
+        <div class="price">S/ 69,90 / mes*</div>
+        <ul>
+          <li>Acceso a máquinas y salas comunes</li>
+          <li>Clases grupales</li>
+          <li>Sin fidelidad</li>
+        </ul>
+        <a href="#" class="btn-join">Inscríbete</a>
+      </div>
+      <div class="plan-card">
+        <img src="https://doriangym.es/wp-content/uploads/2019/12/apuntarse-a-un-gimnasio.jpg" alt="">
+        <h3>Plan Smart</h3>
+        <div class="price">S/ 89,90 / mes</div>
+        <ul>
+          <li>Acceso a tu sede elegida</li>
+          <li>Incluye clases grupales</li>
+          <li>Smart Fit App</li>
+        </ul>
+        <a href="#" class="btn-join">Inscríbete</a>
+      </div>
+      <div class="plan-card">
+        <img src="https://cdn-3.expansion.mx/dims4/default/4d692f8/2147483647/strip/true/crop/4244x2228+0+301/resize/1200x630!/format/jpg/quality/80/?url=https:%2F%2Fcherry-brightspot.s3.amazonaws.com%2F8f%2Fa9%2Fa84c9f42432dafb9deb77a971eab%2Fshutterstock-230548615.jpg" alt="">
+        <h3>Plan Black</h3>
+        <div class="price">Desde S/ 79,90 / mes*</div>
+        <ul>
+          <li>Acceso ilimitado en cualquier sede</li>
+          <li>Máquinas, pesas y áreas libres</li>
+          <li>5 invitados al mes</li>
+        </ul>
+        <a href="#" class="btn-join">Inscríbete</a>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:1rem; font-size:0.9rem;">*Precio promocional por 3 meses</p>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="benefits">
+    <h2>Ventajas de entrenar con Smart Fit</h2>
+    <ul class="benefits-list">
+      <li>Acceso a más de 1700 gimnasios en Latinoamérica.</li>
+      <li>Equipos modernos y zonas de peso libre.</li>
+      <li>Clases grupales con instructores especializados.</li>
+      <li>Acceso a nuestra app para entrenamiento personalizado.</li>
+    </ul>
+  </section>
+
+  <!-- SEDES -->
+  <section class="locations">
+    <h2>Nuestras Sedes</h2>
+    <div class="locations-grid">
+      <div class="location-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.JlVBhL-AvJ6K4fbhR6suFAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imgen">
+        <h3>Lima Centro</h3>
+        <p>Av. Example 123</p>
+        <p>Lunes - Domingo: 5am - 11pm</p>
+      </div>
+      <div class="location-card">
+        <img src="https://th.bing.com/th/id/R.8cb183bf3d0e9da122fef5285c17fc25?rik=9fgR5QpYJ2X0gA&pid=ImgRaw&r=0" alt="miraflores">
+        <h3>Miraflores</h3>
+        <p>Av. Example 456</p>
+        <p>Lunes - Domingo: 5am - 11pm</p>
+      </div>
+      <div class="location-card">
+        <img src="https://c8.alamy.com/comp/FCDY2K/san-isidro-district-in-lima-city-peru-FCDY2K.jpg" alt="san isidro">
+        <h3>San Isidro</h3>
+        <p>Av. Example 789</p>
+        <p>Lunes - Domingo: 5am - 11pm</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <h2>Suscríbete a nuestro boletín</h2>
+    <p>Recibe promociones y novedades</p>
+    <form>
+      <input type="email" placeholder="Tu email">
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Smart Fit Perú. Todos los derechos reservados.</p>
+    <p>
+      <a href="#">Términos y condiciones</a> | 
+      <a href="#">Política de privacidad</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a>
+    </p>
+  </footer>
+
+  <script>
+    // Toggle menú móvil
+    function toggleMenu(){
+      const menu = document.querySelector('.menu');
+      menu.classList.toggle('active');
+    }
+  </script>
+
+ </body>
+ </html>
